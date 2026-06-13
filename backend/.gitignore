@@ -1,0 +1,231 @@
+# ============================================
+# AI CONTENT STUDIO - GITIGNORE
+# ============================================
+
+# === ENVIRONMENT VARIABLES ===
+# Never commit your API keys or secrets!
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+node_modules/
+# === PYTHON ===
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python distributions
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Python virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Poetry
+poetry.lock
+.poetry/
+
+# === DATABASE ===
+# Database files
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sql
+*.db3
+
+# Database backups
+backups/
+*.backup
+*.dump
+
+# === UPLOADS & GENERATED FILES ===
+# User uploaded/generated content
+uploads/
+generated/
+exports/
+temp/
+downloads/
+media/
+staticfiles/
+
+# Log files
+*.log
+*.logs
+app.log
+access.log
+error.log
+development.log
+test.log
+production.log
+
+# === IDE & EDITORS ===
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# NetBeans
+nbproject/
+.nb-gradle/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# === OPERATING SYSTEM ===
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# === SECURITY ===
+# Never commit these
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+secrets/
+secret/
+
+# === TESTING ===
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# === DOCKER ===
+Dockerfile
+docker-compose*.yml
+.dockerignore
+.docker/
+
+# === DEPLOYMENT ===
+# Deployment configs
+.cpanel.yml
+.elasticbeanstalk/
+.ebextensions/
+.deploy/
+.vercel
+.netlify
+.terraform/
+
+# === PACKAGE LOCK FILES ===
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# === MISC ===
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# === CUSTOM RULES FOR AI CONTENT STUDIO ===
+# Keep these safe!
+!uploads/.gitkeep  # Keep the folder but not contents
+!exports/.gitkeep
+!backups/.gitkeep
+
+# API keys in any file
+*apikey*
+*api_key*
+*apisecret*
+*api_secret*
+*secret_key*
+*SECRET_KEY*
+*password*
+*PASSWORD*
+*token*
+*TOKEN*
+*credential*
+*CREDENTIAL*
